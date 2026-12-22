@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mason Lam</title>
+<meta name="description" content="Mason Lam: student researcher in machine learning for medicine, hockey center forward and jazz drummer at The Harker School.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=League+Spartan:wght@300;700;800&display=swap">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#1f5673}
+a{color:inherit}a:hover{color:inherit;opacity:.85}
+a:focus-visible,button:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #f0c35c;outline-offset:3px}
+section{scroll-margin-top:0}
+.obj{position:absolute;cursor:grab;user-select:none;filter:drop-shadow(14px 22px 16px rgba(6,28,42,.42))}
+.obj:active{cursor:grabbing}.obj svg{display:block;width:100%;height:auto;overflow:visible}
+.cut{filter:drop-shadow(14px 22px 16px rgba(6,28,42,.36))}
+.zig{-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/44px 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/44px 51% repeat-x;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/44px 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/44px 51% repeat-x}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;text-align:left}
+.t th,.t td{padding:13px 16px 13px 0;border-bottom:1px solid rgba(18,58,82,.28);vertical-align:top}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.pad{position:absolute;aspect-ratio:1;border-radius:50%;padding:0;cursor:pointer;font:600 clamp(13px,1.3vw,17px)/1.1 'Instrument Sans',sans-serif}
+@media(max-width:1100px){.wide{display:none!important}.obj{pointer-events:none}.sticks{left:-24px!important}.stick{right:0!important}}
+@media(max-width:760px){.t{font-size:13px}.t th,.t td{padding-right:10px}.stick{right:-34px!important;width:74px!important;top:300px!important}.sticks{left:-44px!important;width:104px!important;top:560px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div data-ref="rootRef" style="background: #1f5673; color: #ffffff; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.55; overflow-x: clip">
+
+<nav aria-label="Sections" style="position: sticky; top: 16px; z-index: 50; display: flex; gap: 2px; margin: 0 clamp(12px, 2vw, 28px); padding-top: 16px; font-size: clamp(13px, 1.1vw, 15px); font-weight: 600">
+<a href="#top" class="wide" style="position: relative; overflow: hidden; flex: 1 1 0; display: flex; align-items: center; justify-content: space-between; min-height: 60px; padding: 0 28px; border-radius: 16px; background: rgba(14, 50, 71, 0.96); text-decoration: none">
+<span data-ref="fillRef" aria-hidden="true" style="position: absolute; inset: 0; background: #2f7598; transform: scaleX(0); transform-origin: left"></span>
+<span style="position: relative">Mason Lam</span>
+<span style="position: relative; font-variant-numeric: tabular-nums"><span data-ref="pctRef">0</span>% scrolled</span>
+</a>
+<a href="#resume" style="flex: 1 0 auto; max-width: 150px; display: flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 9px; border-radius: 30px; background: rgba(14, 50, 71, 0.96); text-decoration: none">Résumé</a>
+<a href="#research" style="flex: 1 0 auto; max-width: 150px; display: flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 9px; border-radius: 30px; background: rgba(14, 50, 71, 0.96); text-decoration: none">Research</a>
+<a href="#hockey" style="flex: 1 0 auto; max-width: 150px; display: flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 9px; border-radius: 30px; background: rgba(14, 50, 71, 0.96); text-decoration: none">Hockey</a>
+<a href="#music" style="flex: 1 0 auto; max-width: 150px; display: flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 9px; border-radius: 30px; background: rgba(14, 50, 71, 0.96); text-decoration: none">Music</a>
+<a href="#contact" style="flex: 1 0 auto; max-width: 150px; display: flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 9px; border-radius: 30px; background: #f0c35c; color: #3d2a05; text-decoration: none">Email</a>
+</nav>
+
+<header id="top" style="position: relative; padding: clamp(28px, 2.8vw, 42px) 0 clamp(90px, 10vw, 150px)">
+<div style="margin: 0 clamp(12px, 2vw, 28px); border-radius: 18vw; background: #a9d3ea; color: #123a52; display: flex; align-items: center; justify-content: center; height: clamp(92px, 18.5vw, 330px)">
+<h1 style="margin: 0; padding-top: 0.13em; font-family: 'League Spartan', sans-serif; font-weight: 800; font-size: clamp(50px, 14.8vw, 270px); line-height: 0.8; letter-spacing: -0.055em; white-space: nowrap">MASON LAM</h1>
+</div>
+<div class="zig" aria-hidden="true" style="margin-top: 26px; height: clamp(120px, 14vw, 200px); background: #e98a72; color: #47130b; display: flex; align-items: center; overflow: hidden">
+<div data-ref="bandRef" style="display: flex; gap: 64px; padding-left: 40px; white-space: nowrap; font-family: 'League Spartan', sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 54px); letter-spacing: -0.03em; line-height: 1">
+<span>Knowledge graphs</span><span>Center forward</span><span>Drum kit</span><span>Gaussian splatting</span><span>Referee</span><span>Congas</span><span>Brain imaging</span><span>Big band</span><span>Knowledge graphs</span><span>Center forward</span><span>Drum kit</span><span>Gaussian splatting</span>
+</div>
+</div>
+
+<div style="position: relative; z-index: 3; width: min(560px, calc(100vw - 56px)); margin: clamp(-150px, -9vw, -60px) auto 0">
+<div class="cut" style="position: relative; border-radius: 26px; background: #f0c35c; padding: 34px 20px 20px">
+<div aria-hidden="true" style="position: absolute; left: 50%; top: -26px; width: 180px; height: 62px; margin-left: -90px; border-radius: 40px 40px 12px 12px; background: #123a52"></div>
+<div aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: #f0c35c"></div>
+<div style="border-radius: 12px; background: #f3fafe; color: #123a52; padding: clamp(36px, 4vw, 52px) clamp(22px, 3vw, 40px) clamp(26px, 3vw, 36px); display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: clamp(27px, 3vw, 40px); line-height: 1.14; letter-spacing: -0.025em; font-weight: 500">Student researcher, center forward and drummer</p>
+<p style="margin: 0">I study at The Harker School. My research is on machine learning for medicine, and the rest of my week goes to the rink and the drum kit.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-weight: 600">
+<a href="#research" style="flex: 1 1 130px; display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 26px; background: #123a52; color: #ffffff; text-decoration: none">Read the research</a>
+<a href="#resume" style="flex: 1 1 130px; display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 26px; border: 2px solid #123a52; text-decoration: none">See the résumé</a>
+</div>
+</div>
+</div>
+</div>
+
+<div class="obj stick" data-drag data-rot="7" data-depth="-0.10" aria-hidden="true" style="z-index: 4; right: 9%; top: 210px; width: clamp(110px, 12vw, 178px); transform: rotate(7deg)">
+<svg viewBox="0 0 170 640"><path d="M104 10 q22 0 22 22 V500 q0 28 -26 44 L46 590 q-34 22 -42 -6 q-6 -22 18 -36 L70 518 q12 -8 12 -24 V32 q0 -22 22 -22Z" fill="#e98a72"/><path d="M104 24 q9 0 9 10 V498 q0 22 -20 34 L40 577 q-18 11 -23 -2 q-3 -12 12 -20 L78 528 q17 -10 17 -32 V34 q0 -10 9 -10Z" fill="#ffe9df"/><path d="M95 34 q0 -10 9 -10 t9 10 V150 H95Z" fill="#47130b"/><path d="M95 48 l18 -9 M95 68 l18 -9 M95 88 l18 -9 M95 108 l18 -9 M95 128 l18 -9 M95 146 l18 -9" stroke="#e98a72" stroke-width="3"/><path d="M66 536 l14 24 M50 545 l14 24 M34 554 l13 20" stroke="#47130b" stroke-width="9"/><text transform="translate(110 440) rotate(-90)" font-family="Instrument Sans, sans-serif" font-weight="700" font-size="15" fill="#9c3f29">Golden State Elite 16AA</text></svg>
+</div>
+<div class="obj sticks" data-drag data-rot="-14" data-depth="-0.06" aria-hidden="true" style="z-index: 4; left: 8%; top: 440px; width: clamp(150px, 15vw, 220px); transform: rotate(-14deg)">
+<svg viewBox="0 0 220 420"><g fill="#f0c35c"><path d="M30 14 q22 -12 34 12 L196 384 q4 18 -12 24 q-16 4 -24 -12 L22 40 q-6 -18 8 -26Z"/></g><path d="M36 24 q12 -4 18 10 L184 384 q2 10 -5 12 q-8 2 -11 -6 L32 38 q-3 -10 4 -14Z" fill="#fff6dc"/><path d="M190 14 q-22 -12 -34 12 L24 384 q-4 18 12 24 q16 4 24 -12 L198 40 q6 -18 -8 -26Z" fill="#f0c35c"/><path d="M184 24 q-12 -4 -18 10 L36 384 q-2 10 5 12 q8 2 11 -6 L188 38 q3 -10 -4 -14Z" fill="#fff6dc"/></svg>
+</div>
+<div class="obj wide" data-drag data-rot="0" data-depth="-0.18" aria-hidden="true" style="z-index: 5; left: 24%; top: 800px; width: 132px">
+<svg viewBox="0 0 132 132"><circle cx="66" cy="66" r="66" fill="#0c2a3c"/><circle cx="66" cy="66" r="50" fill="#1d4a63"/><circle cx="66" cy="66" r="44" fill="none" stroke="#a9d3ea" stroke-width="2"/><text x="66" y="82" text-anchor="middle" font-family="League Spartan, sans-serif" font-weight="800" font-size="42" letter-spacing="-2" fill="#eaf6fc">ML</text></svg>
+</div>
+<p class="wide" style="position: absolute; right: 5%; bottom: 60px; margin: 0; max-width: 210px; color: #d8edf8">Pick up the stick, the puck or the drumsticks and drag them around.</p>
+</header>
+
+<section aria-label="Highlights and résumé" style="position: relative; padding: 20px clamp(14px, 3vw, 44px) 190px">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 36px; align-items: center">
+
+<div class="cut" style="flex: 1 1 300px; max-width: 420px; transform: rotate(-2deg)">
+<div style="background: #e98a72; color: #47130b; border-radius: 10px; padding: 34px 30px; -webkit-mask: radial-gradient(circle 17px at 0 50%, #0000 98%, #000) left / 51% 58px, radial-gradient(circle 17px at 100% 50%, #0000 98%, #000) right / 51% 58px; -webkit-mask-repeat: repeat-y; mask: radial-gradient(circle 17px at 0 50%, #0000 98%, #000) left / 51% 58px, radial-gradient(circle 17px at 100% 50%, #0000 98%, #000) right / 51% 58px; mask-repeat: repeat-y">
+<div style="padding: 0 12px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'League Spartan', sans-serif; font-weight: 800; font-size: clamp(56px, 5.6vw, 82px); line-height: 0.82; letter-spacing: -0.055em; padding-top: 8px">First author</div>
+<div style="font-weight: 600">NeurIPS 2026 Workshop, AI for Drug Discovery: Bridging the Translation Gap</div>
+</div>
+</div>
+</div>
+
+<div class="cut" style="flex: 1 1 300px; max-width: 420px; transform: translateY(18px)">
+<div style="position: relative; max-width: 400px; margin: 0 auto">
+<svg viewBox="0 20 400 310" aria-hidden="true" style="display: block; width: 100%; height: auto"><path d="M72 124 A128 100 0 0 1 328 124 Q330 132 340 132 H372 Q400 128 400 156 V302 Q400 330 372 330 H28 Q0 330 0 302 V160 Q0 132 28 132 H60 Q70 132 72 124Z" fill="#f0c35c"/></svg>
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-align: center; color: #3d2a05; padding: 0 22px 34px; gap: 20px">
+<div style="font-family: 'League Spartan', sans-serif; font-weight: 800; font-size: clamp(120px, 11vw, 158px); line-height: 0.78; letter-spacing: -0.06em">3rd</div>
+<div style="font-weight: 600; line-height: 1.35">Place, California state finals, National Economics Challenge</div>
+</div>
+</div>
+</div>
+
+<div class="cut" style="flex: 1 1 300px; max-width: 420px; transform: rotate(2deg); display: flex; justify-content: center">
+<div style="width: min(330px, 100%); aspect-ratio: 1; border-radius: 50%; background: #0c2a3c; display: grid; place-items: center">
+<div style="width: 84%; aspect-ratio: 1; border-radius: 50%; background: #1d4a63; color: #eaf6fc; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px">
+<div style="font-weight: 600">Top</div>
+<div style="font-family: 'League Spartan', sans-serif; font-weight: 800; font-size: clamp(100px, 10vw, 136px); line-height: 0.76; letter-spacing: -0.06em">50</div>
+<div style="font-weight: 600; max-width: 190px; line-height: 1.35">player in CAHA for points</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="resume" class="cut" style="position: relative; scroll-margin-top: 104px">
+<div style="display: flex; align-items: stretch">
+<div style="background: #a9d3ea; color: #123a52; border-radius: 24px 0 0 0; padding: 20px 26px 4px 34px; font-family: 'League Spartan', sans-serif; font-weight: 800"><h2 style="margin: 0; font-size: 34px; line-height: 1; letter-spacing: -0.04em">Résumé</h2></div>
+<svg width="52" viewBox="0 0 44 44" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-left: -1px; height: auto"><path d="M0 0 C14 0 22 44 44 44 H0Z" fill="#a9d3ea"/></svg>
+</div>
+<div style="background: #a9d3ea; color: #123a52; border-radius: 0 28px 28px 28px; padding: 22px clamp(16px, 2.6vw, 38px) 22px; margin-top: -1px">
+<table class="t">
+<thead><tr><th scope="col" style="width: 38%">Where</th><th scope="col" style="width: 47%">What</th><th scope="col" style="width: 15%">Grade</th></tr></thead>
+<tbody>
+<tr><th scope="row">X-Camp Summer Research Program</th><td>Research on language models and biomedical knowledge graphs</td><td>11</td></tr>
+<tr><th scope="row">COSMOS, UC Davis</th><td>Four weeks of machine learning, final project on text-to-3D</td><td>10</td></tr>
+<tr><th scope="row">Lumiere Education</th><td>Research on brain tumor detection from CT and MRI scans</td><td>10</td></tr>
+<tr><th scope="row">X-Camp</th><td>Recursion, graph search and data structures, three terms</td><td>9–10</td></tr>
+<tr><th scope="row">Golden State Elite Hockey Club</th><td>Center forward, 16AA</td><td>9–11</td></tr>
+<tr><th scope="row">Youth hockey leagues</th><td>Referee, house league to 13AAA</td><td>9–11</td></tr>
+<tr><th scope="row">San Jose Little Sharks</th><td>Volunteer coach, ages 5 to 8</td><td>9</td></tr>
+<tr><th scope="row">Stanford Jazz Workshop</th><td>Drum kit and Latin congas</td><td>9–11</td></tr>
+<tr><th scope="row">Harker School Jazz Band</th><td>Drum kit and Latin percussion</td><td>9–10</td></tr>
+<tr><th scope="row">Harker Certificate Program</th><td>Masterclasses, and 20+ hours as a volunteer usher</td><td>9–11</td></tr>
+<tr><th scope="row">DECA</th><td>Competitor in Start-up Business and in Hospitality and Tourism</td><td>9–10</td></tr>
+<tr><th scope="row">Harker cross country and track</th><td>Distance runner and sprinter</td><td>9–10</td></tr>
+<tr><th scope="row">FRC Robotics Club</th><td>Robot design and CAD in Onshape</td><td>9</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<section id="research" style="position: relative; margin-top: -80px; border-radius: 80px 80px 0 0; background: #cfe6f3; color: #123a52; padding: 0 clamp(16px, 3vw, 44px) 190px">
+<div aria-hidden="true" style="height: 52px; margin: 0 60px; background: radial-gradient(circle at 50% 36px, #1f5673 13px, transparent 13.6px) 0 0 / 78px 52px round, linear-gradient(90deg, transparent calc(50% - 3px), #1f5673 calc(50% - 3px) calc(50% + 3px), transparent calc(50% + 3px)) 0 0 / 78px 30px round no-repeat, linear-gradient(90deg, transparent calc(50% - 3px), #1f5673 calc(50% - 3px) calc(50% + 3px), transparent calc(50% + 3px)) 0 0 / 78px 30px repeat-x; background-repeat: round no-repeat, no-repeat, round no-repeat"></div>
+<div style="max-width: 1320px; margin: 0 auto; padding-top: clamp(60px, 8vw, 120px); display: flex; flex-direction: column; gap: clamp(80px, 9vw, 140px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 60px">
+<h2 style="margin: 0; font-family: 'League Spartan', sans-serif; font-weight: 300; font-size: clamp(76px, 16vw, 236px); line-height: 0.78; letter-spacing: -0.065em">Research</h2>
+<p style="margin: 0; max-width: 340px">Three projects in machine learning, two of them about medicine and one about seeing in 3D.</p>
+</div>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px clamp(32px, 5vw, 80px); align-items: center">
+<div style="background: #1f5673; border-radius: 28px; padding: clamp(18px, 2.4vw, 34px)">
+<svg viewBox="0 0 600 470" role="img" aria-label="A drug linked to three proteins, each linked to Parkinson's disease by a line marked with a question mark" style="display: block; width: 100%; height: auto; font-family: 'Instrument Sans', sans-serif; font-weight: 600">
+<g stroke="#a9d3ea" stroke-width="4" fill="none"><path d="M100 235 L290 80 M100 235 H290 M100 235 L290 390"/><path d="M290 80 L500 235 M290 235 H500 M290 390 L500 235" stroke="#f0c35c" stroke-dasharray="4 13" stroke-linecap="round" stroke-width="6"/></g>
+<circle cx="100" cy="235" r="72" fill="#f3fafe"/><text x="100" y="244" text-anchor="middle" font-size="27" fill="#123a52">Drug</text>
+<g fill="#a9d3ea"><circle cx="290" cy="80" r="56"/><circle cx="290" cy="235" r="56"/><circle cx="290" cy="390" r="56"/></g><g fill="#123a52" font-size="23" text-anchor="middle"><text x="290" y="88">Protein</text><text x="290" y="243">Protein</text><text x="290" y="398">Protein</text></g>
+<circle cx="505" cy="235" r="88" fill="#e98a72"/><text x="505" y="243" text-anchor="middle" font-size="25" fill="#47130b">Parkinson’s</text>
+<g fill="#f0c35c"><circle cx="392" cy="155" r="25"/><circle cx="382" cy="235" r="25"/><circle cx="392" cy="315" r="25"/></g><g fill="#3d2a05" font-size="32" font-weight="700" text-anchor="middle"><text x="392" y="166">?</text><text x="382" y="246">?</text><text x="392" y="326">?</text></g>
+</svg>
+<p style="margin: 18px 0 0; color: #e4f2fa; font-size: 15px">An association-only graph says a protein is linked to the disease. It leaves out the therapeutic direction.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: clamp(29px, 3.1vw, 46px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Relevance Is Not Direction: An Association-Only Knowledge Graph Degrades an LLM’s Drug-Repurposing Ranking</h3>
+<p style="margin: 0; max-width: 62ch">Biomedical knowledge graphs built from databases such as Open Targets are assumed to help a language model that retrieves from them (Graph RAG). I tested that on drug candidates for Parkinson’s disease. When the graph left out therapeutic direction, the model ranked candidates worse than it did with no graph at all.</p>
+<p style="margin: 0; max-width: 62ch">This came out of six weeks in a small research group at X-Camp, mentored by a professor from Brown University.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 15px; font-weight: 600">
+<span style="padding: 10px 18px; border-radius: 22px; background: #123a52; color: #ffffff">NeurIPS 2026 Workshop, first author</span>
+<span style="padding: 10px 18px; border-radius: 22px; background: #123a52; color: #ffffff">IEEE MAI-BIBM Workshop 2026, co-first author</span>
+</div>
+</div>
+</article>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px clamp(32px, 5vw, 80px); align-items: center">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: clamp(29px, 3.1vw, 46px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Building 3D models from a sentence</h3>
+<p style="margin: 0; max-width: 62ch">My final project at COSMOS, the California State Summer School for Mathematics and Science at UC Davis, turned text prompts into 3D models with help from an undergraduate student.</p>
+<p style="margin: 0; max-width: 62ch">It uses Gaussian splatting: thousands of soft 3D blobs, each with its own color, position and density, tuned until together they look like the object. A Schrödinger bridge diffusion model then adjusted the Gaussians at different camera angles.</p>
+<p style="margin: 0; max-width: 62ch">Along the way I studied SVMs, CNNs, language models and neural radiance fields, the rendering method that splatting improves on.</p>
+</div>
+<div style="background: #0c2a3c; color: #e4f2fa; border-radius: 28px; padding: clamp(14px, 2vw, 26px); display: flex; flex-direction: column; gap: 12px">
+<canvas data-ref="splatRef" width="900" height="720" role="img" aria-label="A drum drawn from soft colored blobs, turning slowly" style="display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; cursor: grab; touch-action: pan-y"></canvas>
+<label for="blob" style="display: flex; align-items: center; gap: 16px; font-weight: 600; font-size: 15px"><span style="white-space: nowrap">Blob size</span><input id="blob" type="range" min="15" max="150" value="80" data-change="setBlob" style="flex: 1; min-width: 0; height: 44px; accent-color: #f0c35c"></label>
+<p style="margin: 0; font-size: 15px">Make the blobs small to see the separate points, then large to watch them close into a surface. Drag the drum to turn it. This is a small demo of the idea, not output from the project.</p>
+</div>
+</article>
+
+<article style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px clamp(32px, 5vw, 80px); align-items: center">
+<div style="background: #e98a72; color: #47130b; border-radius: 28px; padding: clamp(18px, 2.4vw, 34px); display: flex; flex-direction: column; gap: 22px">
+<svg viewBox="0 0 600 300" role="img" aria-label="Two drawings of a brain slice, one as a CT scan and one as an MRI scan, each with a tumor marked" style="display: block; width: 100%; height: auto">
+<g transform="translate(150 150)"><ellipse rx="112" ry="138" fill="#fff3ec"/><ellipse rx="96" ry="121" fill="#7b3a2c"/><path d="M0 -112 V112" stroke="#fff3ec" stroke-width="4"/><path d="M-12 -40 q-34 8 -24 46 q8 26 24 24 Z M12 -40 q34 8 24 46 q-8 26 -24 24 Z" fill="#47130b"/><circle cx="50" cy="-58" r="21" fill="#f0c35c"/></g>
+<g transform="translate(450 150)"><ellipse rx="112" ry="138" fill="#47130b"/><ellipse rx="100" ry="125" fill="#fff3ec"/><g fill="none" stroke="#c4614a" stroke-width="7" stroke-linecap="round"><path d="M0 -112 V112"/><path d="M-22 -98 q-34 12 -18 34 t-22 32 M-86 -24 q30 4 26 26 t28 18 M-84 34 q28 -8 34 14 t28 18 M-22 100 q-22 -8 -14 -28 M-24 -30 q-14 14 0 28"/><path d="M22 -98 q34 12 18 34 M86 -14 q-30 4 -26 26 t-28 18 M84 38 q-28 -8 -34 14 t-28 18 M22 100 q22 -8 14 -28 M24 -30 q14 14 0 28"/></g><circle cx="54" cy="-52" r="21" fill="#f0c35c" stroke="#47130b" stroke-width="4"/></g>
+</svg>
+<table class="t" style="font-size: 16px">
+<thead><tr><th scope="col" style="width: 34%">Trained on</th><th scope="col" style="width: 33%">Tested on CT</th><th scope="col" style="width: 33%">Tested on MRI</th></tr></thead>
+<tbody>
+<tr><th scope="row">CT only</th><td>Same scan type</td><td>Inconsistent</td></tr>
+<tr><th scope="row">MRI only</th><td>Inconsistent</td><td>Same scan type</td></tr>
+<tr><th scope="row">CT and MRI</th><td><b>More accurate</b></td><td><b>More accurate</b></td></tr>
+</tbody>
+</table>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: clamp(29px, 3.1vw, 46px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Enhancing Deep Learning Models for Brain Tumor Detection using multi-modal CT and MRI scans</h3>
+<p style="margin: 0; max-width: 62ch">For Lumiere Education I asked whether a model that learns from both kinds of scan finds brain tumors better than one that learns from a single kind. It does, and it generalizes better too.</p>
+<p style="margin: 0; max-width: 62ch">A model trained only on MRI could not reliably find tumors in CT scans, and the reverse was also true. Training on both avoids that, so the same model is usable in more places.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section id="hockey" style="position: relative; margin-top: -80px; border-radius: 80px 80px 0 0; background: #f5fbfe; color: #123a52; padding: clamp(80px, 9vw, 140px) clamp(16px, 3vw, 44px) 190px">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 4vw, 60px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 60px">
+<h2 style="margin: 0; font-family: 'League Spartan', sans-serif; font-weight: 300; font-size: clamp(76px, 16vw, 236px); line-height: 0.78; letter-spacing: -0.065em">Hockey</h2>
+<p style="margin: 0; max-width: 340px">I play it, I referee it, and I have taught it to five-year-olds.</p>
+</div>
+<svg viewBox="0 0 1200 510" role="img" aria-label="A hockey rink from above, with a dashed line showing a puck going from center ice into the net" style="display: block; width: 100%; height: auto">
+<rect x="6" y="6" width="1188" height="498" rx="150" fill="#ffffff" stroke="#123a52" stroke-width="10"/>
+<path d="M90 45 V465 M1110 45 V465" stroke="#d1503a" stroke-width="4"/><path d="M420 11 V499 M780 11 V499" stroke="#2f7fb5" stroke-width="14"/><path d="M600 11 V499" stroke="#d1503a" stroke-width="12"/>
+<g fill="none" stroke="#d1503a" stroke-width="4"><circle cx="230" cy="135" r="74"/><circle cx="230" cy="375" r="74"/><circle cx="970" cy="135" r="74"/><circle cx="970" cy="375" r="74"/></g><circle cx="600" cy="255" r="78" fill="#ffffff" stroke="#2f7fb5" stroke-width="5"/>
+<g fill="#d1503a"><circle cx="230" cy="135" r="9"/><circle cx="230" cy="375" r="9"/><circle cx="970" cy="135" r="9"/><circle cx="970" cy="375" r="9"/><circle cx="470" cy="135" r="9"/><circle cx="470" cy="375" r="9"/><circle cx="730" cy="135" r="9"/><circle cx="730" cy="375" r="9"/></g>
+<path d="M90 210 a48 45 0 0 1 0 90Z M1110 210 a48 45 0 0 0 0 90Z" fill="#a9d3ea" stroke="#d1503a" stroke-width="4"/><path d="M90 228 h-26 q-10 27 0 54 h26 M1110 228 h26 q10 27 0 54 h-26" fill="none" stroke="#123a52" stroke-width="5"/>
+<path d="M600 255 C690 180 760 220 830 300 S1000 330 1112 252" fill="none" stroke="#123a52" stroke-width="7" stroke-dasharray="2 18" stroke-linecap="round"/><circle cx="600" cy="255" r="24" fill="#0c2a3c"/><circle cx="600" cy="255" r="14" fill="#1d4a63"/>
+</svg>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 44px clamp(28px, 4vw, 64px)">
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Coach</h3><p style="margin: 0; font-weight: 600">San Jose Little Sharks, volunteer</p><p style="margin: 0">I taught players aged 5 to 8 to skate, handle the puck, pass and shoot, and supervised their scrimmages every week.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Center forward</h3><p style="margin: 0; font-weight: 600">Golden State Elite Hockey Club, 16AA</p><p style="margin: 0">Practices, tournaments, conditioning and an intensive summer training camp since 9th grade. I earned CAHA’s Hat Trick patch and rank among its top 50 players for points.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Referee</h3><p style="margin: 0; font-weight: 600">Youth games, house league to 13AAA</p><p style="margin: 0">With one or two other officials I run the game, explain penalties to players, coaches and parents, record the stats, and file a report when a penalty calls for a suspension.</p></div>
+</div>
+</div>
+</section>
+
+<section id="music" style="position: relative; margin-top: -80px; border-radius: 80px 80px 0 0; background: #e98a72; color: #47130b; padding: clamp(80px, 9vw, 140px) clamp(16px, 3vw, 44px) 190px">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 4vw, 60px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 60px">
+<h2 style="margin: 0; font-family: 'League Spartan', sans-serif; font-weight: 300; font-size: clamp(76px, 16vw, 236px); line-height: 0.78; letter-spacing: -0.065em">Music</h2>
+<p style="margin: 0; max-width: 340px">I play drum kit and Latin percussion, mostly jazz. Tap a drum to hear it.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 44px clamp(32px, 5vw, 80px); align-items: center">
+<div role="group" aria-label="Playable drum kit" style="position: relative; width: 100%; aspect-ratio: 100 / 70">
+<button type="button" class="pad cut" data-click="hat" style="left: 2%; top: 22.8%; width: 20%; border: 0; color: #3d2a05; background: radial-gradient(circle, #a8781a 0 7%, #f0c35c 7.5% 40%, #e0b04a 40.5% 55%, #f0c35c 55.5%)"><span style="position: relative; top: 26%">Hi-hat</span></button>
+<button type="button" class="pad cut" data-click="snare" style="left: 10%; top: 57.1%; width: 24%; border: clamp(6px, 0.9vw, 13px) solid #123a52; color: #123a52; background: #f5fbfe">Snare</button>
+<button type="button" class="pad cut" data-click="kick" style="left: 36%; top: 42.8%; width: 32%; border: clamp(9px, 1.4vw, 20px) solid #47130b; color: #47130b; background: radial-gradient(circle, #f0c35c 0 36%, #fff3ec 36.5%)">Kick</button>
+<button type="button" class="pad cut" data-click="tom" style="left: 33%; top: 4.3%; width: 22%; border: clamp(6px, 0.9vw, 13px) solid #1f5673; color: #123a52; background: #f5fbfe">Tom</button>
+<button type="button" class="pad cut" data-click="ride" style="left: 66%; top: 2.8%; width: 28%; border: 0; color: #3d2a05; background: radial-gradient(circle, #a8781a 0 6%, #f0c35c 6.5% 30%, #e0b04a 30.5% 44%, #f0c35c 44.5% 58%, #e0b04a 58.5%)"><span style="position: relative; top: 24%">Ride</span></button>
+<button type="button" class="pad cut" data-click="congaHigh" style="left: 69%; top: 48.5%; width: 18%; border: clamp(5px, 0.7vw, 10px) solid #0c2a3c; color: #3d2a05; background: #ffe2b0">Conga</button>
+<button type="button" class="pad cut" data-click="congaLow" style="left: 80%; top: 68.5%; width: 20%; border: clamp(5px, 0.7vw, 10px) solid #0c2a3c; color: #3d2a05; background: #ffd38a">Low conga</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Harker School Jazz Band</h3><p style="margin: 0; max-width: 60ch">Drum kit and Latin percussion in a big band that rehearses three times a week all year and performs three or four times. One of those concerts was at Royce Hall, UCLA.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Stanford Jazz Workshop</h3><p style="margin: 0; max-width: 60ch">Drum kit and congas. Classes in theory, rudiments and beats, daily small-group playing, and two pieces performed at the end of each week with a solo in every performance.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 500">Harker Certificate Program</h3><p style="margin: 0; max-width: 60ch">Workshops and masterclasses with musicians such as Taylor Eigsti, and more than 20 hours ushering at school plays, musicals and concerts.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<footer id="contact" style="position: relative; margin-top: -80px; border-radius: 80px 80px 0 0; background: #1f5673; padding: clamp(80px, 9vw, 130px) clamp(12px, 2vw, 28px) 32px; display: flex; flex-direction: column; gap: 32px">
+<p style="margin: 0 auto; text-align: center; font-size: clamp(27px, 3vw, 40px); line-height: 1.15; letter-spacing: -0.025em; font-weight: 500; max-width: 720px; text-wrap: balance">Want to talk about research, hockey or a gig?</p>
+<a href="mailto:mason.zh.lam@gmail.com" style="display: flex; align-items: center; justify-content: center; min-height: clamp(84px, 13vw, 210px); border-radius: 110px; background: #a9d3ea; color: #123a52; text-decoration: none; font-family: 'League Spartan', sans-serif; font-weight: 800; font-size: clamp(23px, 6.6vw, 108px); letter-spacing: -0.05em; line-height: 1; padding: 0.12em 16px 0; white-space: nowrap">mason.zh.lam@gmail.com</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 0 12px">
+<button type="button" data-click="copy" style="min-height: 48px; padding: 0 26px; border-radius: 24px; border: 0; background: #f0c35c; color: #3d2a05; font: 600 16px 'Instrument Sans', sans-serif; cursor: pointer"><span data-text="copyLabel">Copy email address</span></button>
+<span>Mason Lam, The Harker School</span>
+<a href="#top" style="display: flex; align-items: center; min-height: 44px">Back to top</a>
+</div>
+</footer>
+</div>
+<script>
+class DCLogic {
+  constructor(props) { this.props = props || {}; }
+  setState(o) { Object.assign(this.state, o); const v = this.renderVals(); document.querySelectorAll('[data-text]').forEach((e) => { e.textContent = v[e.dataset.text]; }); }
+}
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { blob: 80, copied: '' };
+    this.size = 0.8; this.yaw = 0.5; this.pitch = 0.5; this.off = [];
+    this.set = {};
+    ['root', 'fill', 'pct', 'band', 'splat'].forEach((k) => { this.set[k] = (el) => { this[k] = el; }; });
+  }
+  on(t, e, f, o) { t.addEventListener(e, f, o); this.off.push(() => t.removeEventListener(e, f, o)); }
+  componentDidMount() {
+    if (!this.root) return;
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.items = [...this.root.querySelectorAll('[data-drag]')].map((el) => ({ el, x: 0, y: 0, r: +el.dataset.rot, d: +el.dataset.depth }));
+    this.items.forEach((o) => {
+      let s = null;
+      this.on(o.el, 'pointerdown', (e) => { if (e.pointerType === 'touch') return; e.preventDefault(); s = { x: e.clientX - o.x, y: e.clientY - o.y }; o.el.setPointerCapture(e.pointerId); });
+      this.on(o.el, 'pointermove', (e) => { if (!s) return; o.x = e.clientX - s.x; o.y = e.clientY - s.y; this.place(); });
+      const end = () => { s = null; };
+      this.on(o.el, 'pointerup', end); this.on(o.el, 'pointercancel', end);
+    });
+    const scroll = () => { if (this.sf) return; this.sf = requestAnimationFrame(() => { this.sf = 0; this.place(); }); };
+    this.on(window, 'scroll', scroll, { passive: true });
+    this.on(window, 'resize', scroll);
+    this.place();
+    this.startSplat();
+  }
+  componentWillUnmount() { this.off.forEach((f) => f()); cancelAnimationFrame(this.sf); cancelAnimationFrame(this.af); if (this.io) this.io.disconnect(); if (this.ac) this.ac.close(); }
+  place() {
+    const y = window.scrollY || 0, max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight), p = Math.min(1, y / max), still = this.mq.matches;
+    if (this.fill) this.fill.style.transform = 'scaleX(' + p + ')';
+    if (this.pct) this.pct.textContent = Math.round(p * 100);
+    if (this.band) this.band.style.transform = 'translateX(' + (still ? 0 : -Math.min(y, 1600) * 0.45) + 'px)';
+    this.items.forEach((o) => { o.el.style.transform = 'translate(' + o.x + 'px,' + (o.y + (still ? 0 : y * o.d)) + 'px) rotate(' + o.r + 'deg)'; });
+  }
+  startSplat() {
+    const c = this.splat; if (!c) return;
+    const pts = [], G = 2.39996;
+    const add = (x, y, z, nx, ny, nz, col, s) => pts.push({ x, y, z, nx, ny, nz, col, s });
+    for (let i = 0; i < 1500; i++) { const a = i * G, h = -0.62 + 1.24 * ((i + 0.5) / 1500); const lug = Math.abs(((a / (Math.PI / 4)) % 1) - 0.5) < 0.07; add(Math.cos(a), h, Math.sin(a), Math.cos(a), 0, Math.sin(a), lug ? 1 : 0, 0.085); }
+    for (const h of [0.66, -0.66]) for (let i = 0; i < 260; i++) { const a = i / 260 * Math.PI * 2; add(1.05 * Math.cos(a), h, 1.05 * Math.sin(a), Math.cos(a), 0, Math.sin(a), 1, 0.07); }
+    for (let i = 0; i < 620; i++) { const a = i * G, r = 0.99 * Math.sqrt((i + 0.5) / 620); add(r * Math.cos(a), 0.68, r * Math.sin(a), 0, 1, 0, r < 0.34 ? 3 : 2, 0.085); add(r * Math.cos(a), -0.68, r * Math.sin(a), 0, -1, 0, 2, 0.085); }
+    const base = [[214, 88, 62], [240, 195, 92], [238, 247, 252], [47, 127, 181]];
+    this.spr = base.map((b) => [0, 1, 2, 3, 4, 5].map((k) => {
+      const s = document.createElement('canvas'); s.width = s.height = 48; const g = s.getContext('2d'), l = 0.42 + k * 0.116, q = b.map((v) => Math.round(v * l)).join(',');
+      const r = g.createRadialGradient(24, 24, 0, 24, 24, 24); r.addColorStop(0, 'rgba(' + q + ',1)'); r.addColorStop(0.45, 'rgba(' + q + ',.86)'); r.addColorStop(1, 'rgba(' + q + ',0)');
+      g.fillStyle = r; g.fillRect(0, 0, 48, 48); return s;
+    }));
+    this.pts = pts; this.auto = true;
+    let d = null;
+    this.on(c, 'pointerdown', (e) => { d = { x: e.clientX, y: e.clientY }; this.auto = false; c.setPointerCapture(e.pointerId); });
+    this.on(c, 'pointermove', (e) => { if (!d) return; this.yaw += (e.clientX - d.x) * 0.01; this.pitch = Math.max(-1.2, Math.min(1.2, this.pitch + (e.clientY - d.y) * 0.008)); d = { x: e.clientX, y: e.clientY }; this.draw(); });
+    const end = () => { d = null; }; this.on(c, 'pointerup', end); this.on(c, 'pointercancel', end);
+    this.on(this.mq, 'change', () => this.spin());
+    this.draw();
+    if (window.IntersectionObserver) { this.io = new IntersectionObserver((es) => { this.seen = es[es.length - 1].isIntersecting; this.spin(); }); this.io.observe(c); }
+  }
+  spin() {
+    cancelAnimationFrame(this.af);
+    let last = 0;
+    const step = (t) => { if (!this.seen || !this.auto || this.mq.matches) return; if (t - last > 32) { this.yaw += 0.008; this.draw(); last = t; } this.af = requestAnimationFrame(step); };
+    this.af = requestAnimationFrame(step);
+  }
+  draw() {
+    const c = this.splat; if (!c || !this.pts) return;
+    const g = c.getContext('2d'), W = c.width, H = c.height, S = 262, cy = Math.cos(this.yaw), sy = Math.sin(this.yaw), cp = Math.cos(this.pitch), sp = Math.sin(this.pitch);
+    g.clearRect(0, 0, W, H);
+    const out = [];
+    for (const p of this.pts) {
+      const nx = p.nx * cy + p.nz * sy, nz0 = -p.nx * sy + p.nz * cy, ny = p.ny * cp - nz0 * sp, nz = p.ny * sp + nz0 * cp;
+      if (nz < -0.12) continue;
+      const x = p.x * cy + p.z * sy, z0 = -p.x * sy + p.z * cy, y = p.y * cp - z0 * sp, z = p.y * sp + z0 * cp, f = 5 / (5 - z);
+      const l = Math.max(0, Math.min(5, Math.round(1.2 + 3.9 * Math.max(0, nx * -0.35 + ny * 0.55 + nz * 0.76))));
+      out.push([z, W / 2 + x * S * f, H / 2 - y * S * f, p.s * S * f * this.size * 2.1, this.spr[p.col][l]]);
+    }
+    out.sort((a, b) => a[0] - b[0]);
+    for (const o of out) g.drawImage(o[4], o[1] - o[3], o[2] - o[3], o[3] * 2, o[3] * 2);
+  }
+  hit(kind, e) {
+    const el = e && e.currentTarget;
+    if (el && el.animate && !this.mq.matches) el.animate([{ transform: 'scale(1)' }, { transform: 'scale(.93)' }, { transform: 'scale(1)' }], { duration: 160 });
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    const a = this.ac || (this.ac = new AC()); if (a.state === 'suspended') a.resume();
+    const t = a.currentTime + 0.005;
+    const tone = (f0, f1, len, vol, type) => { const o = a.createOscillator(), g = a.createGain(); o.type = type || 'sine'; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + len * 0.5); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + len); o.connect(g).connect(a.destination); o.start(t); o.stop(t + len); };
+    const noise = (hp, len, vol) => { const n = Math.ceil(a.sampleRate * len), b = a.createBuffer(1, n, a.sampleRate), d = b.getChannelData(0); for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1; const s = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain(); s.buffer = b; f.type = 'highpass'; f.frequency.value = hp; g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + len); s.connect(f).connect(g).connect(a.destination); s.start(t); };
+    if (kind === 'kick') { tone(140, 42, 0.42, 0.9); }
+    if (kind === 'snare') { noise(1400, 0.2, 0.45); tone(210, 150, 0.13, 0.4, 'triangle'); }
+    if (kind === 'hat') noise(7500, 0.07, 0.35);
+    if (kind === 'tom') tone(185, 95, 0.36, 0.7);
+    if (kind === 'ride') { noise(6000, 0.9, 0.12); tone(3150, 3140, 0.7, 0.05, 'triangle'); }
+    if (kind === 'high') { tone(330, 285, 0.24, 0.7); noise(2500, 0.02, 0.2); }
+    if (kind === 'low') { tone(220, 180, 0.34, 0.8); noise(2000, 0.02, 0.18); }
+  }
+  renderVals() {
+    const h = (k) => (e) => this.hit(k, e);
+    return {
+      rootRef: this.set.root, fillRef: this.set.fill, pctRef: this.set.pct, bandRef: this.set.band, splatRef: this.set.splat,
+      blob: this.state.blob,
+      setBlob: (e) => { const v = +e.target.value; this.size = v / 100; this.setState({ blob: v }); this.draw(); },
+      kick: h('kick'), snare: h('snare'), hat: h('hat'), tom: h('tom'), ride: h('ride'), congaHigh: h('high'), congaLow: h('low'),
+      copyLabel: this.state.copied || 'Copy email address',
+      copy: () => { const done = (m) => { this.setState({ copied: m }); clearTimeout(this.ct); this.ct = setTimeout(() => this.setState({ copied: '' }), 2200); }; try { navigator.clipboard.writeText('mason.zh.lam@gmail.com').then(() => done('Copied'), () => done('Select the address to copy it')); } catch (err) { done('Select the address to copy it'); } }
+    };
+  }
+}
+{
+  const c = new Component({}), v = c.renderVals();
+  document.querySelectorAll('[data-ref]').forEach((e) => v[e.dataset.ref](e));
+  document.querySelectorAll('[data-click]').forEach((e) => e.addEventListener('click', (ev) => c.renderVals()[e.dataset.click](ev)));
+  document.querySelectorAll('[data-change]').forEach((e) => e.addEventListener('input', (ev) => c.renderVals()[e.dataset.change](ev)));
+  c.componentDidMount();
+}
+</script>
+</body>
+</html>
